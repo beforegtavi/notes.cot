@@ -5,20 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>College Notes Portal</title>
     
-    <!-- Premium Typography -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Icons -->
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Bulletproof Stylesheet -->
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="dark-theme">
 
-    <!-- Navigation -->
+    
     <nav class="navbar glass-effect">
         <div class="nav-container">
             <a href="/" class="nav-brand">
@@ -42,9 +42,9 @@
         </div>
     </nav>
 
-    <!-- Main Content -->
+    
     <main class="page-content">
-        <!-- Hero Section -->
+        
         <section class="hero">
             <div class="badge">Platform v2.0</div>
             <h1 class="gradient-text">Welcome to the College Notes Portal</h1>
@@ -53,70 +53,105 @@
             </p>
         </section>
 
-        <!-- Access Guidelines Section -->
+        
         <section class="guidelines">
             <div class="section-header">
                 <h2>Authentication Protocols</h2>
                 <p>Strict ID formatting is enforced for platform access. Follow your branch format precisely.</p>
+
+                
+                <div class="portal-stats-bar" aria-label="Portal statistics">
+                    <div class="stat-pill">
+                        <span class="stat-dot"></span>
+                        <span class="stat-label">Total Materials</span>
+                        <strong class="stat-value" id="global-materials">--</strong>
+                    </div>
+                    <span class="stat-sep" aria-hidden="true"></span>
+                    <div class="stat-pill">
+                        <i class="fa-solid fa-download stat-icon"></i>
+                        <span class="stat-label">Total Downloads</span>
+                        <strong class="stat-value" id="global-downloads">--</strong>
+                    </div>
+                </div>
             </div>
 
             <div class="card-grid">
-                <!-- CSE Card -->
+                
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <span class="material-badge" data-branch-count="CSE">-- Files</span>
+                    </div>
                     <h3>Computer Science</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> CSE-26</p>
+                        <p><strong>ID Format:</strong> CSE-26</p>
                         <div class="example-box">
-                            <span>Standardized access for all students. </span>
+                            <span>Standardized access for all students.</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- DS & AI Card -->
+                
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
-                    <h3>DS & AI</h3>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <span class="material-badge" data-branch-count="AI DS">-- Files</span>
+                    </div>
+                    <h3>DS &amp; AI</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> AIDS-26</p>
+                        <p><strong>ID Format:</strong> AIDS-26</p>
                         <div class="example-box">Standardized access for all students.</div>
                     </div>
                 </div>
 
                 <!-- IT Card -->
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <span class="material-badge" data-branch-count="IT">-- Files</span>
+                    </div>
                     <h3>Information Tech</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> IT-26</p>
+                        <p><strong>ID Format:</strong> IT-26</p>
                         <div class="example-box">Standardized access for all students.</div>
                     </div>
                 </div>
 
-                <!-- ECE & Chem Card -->
+                <!-- ECE Card -->
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-satellite-dish"></i></div>
-                    <h3>Electronics & Communication</h3>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                        <span class="material-badge" data-branch-count="ECE">-- Files</span>
+                    </div>
+                    <h3>Electronics &amp; Communication</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> ECE-26</p>
+                        <p><strong>ID Format:</strong> ECE-26</p>
                         <div class="example-box">Standardized access for all students.</div>
                     </div>
                 </div>
 
+                <!-- ME Card -->
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
-                    <h3>Machanical Engg.</h3>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-gears"></i></div>
+                        <span class="material-badge" data-branch-count="ME">-- Files</span>
+                    </div>
+                    <h3>Mechanical Engg.</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> ME-26</p>
+                        <p><strong>ID Format:</strong> ME-26</p>
                         <div class="example-box">Standardized access for all students.</div>
                     </div>
                 </div>
 
+                <!-- CE Card -->
                 <div class="info-card glass-panel">
-                    <div class="card-icon"><i class="fa-solid fa-flask"></i></div>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fa-solid fa-flask"></i></div>
+                        <span class="material-badge" data-branch-count="CE">-- Files</span>
+                    </div>
                     <h3>Chemical Engg.</h3>
                     <div class="card-body">
-                        <p><strong>Id Format:</strong> CHE-26</p>
+                        <p><strong>ID Format:</strong> CHE-26</p>
                         <div class="example-box">Standardized access for all students.</div>
                     </div>
                 </div>
@@ -171,8 +206,8 @@
                         <option value="CSE">Computer Science</option>
                         <option value="ME">Mechanical Engineering</option>
                         <option value="IT">Information Technology</option>
-                        <option value="AI DS">AI & DS</option>
-                        <option value="ECE">Electronics & Comm.</option>
+                        <option value="AI DS">AI &amp; DS</option>
+                        <option value="ECE">Electronics &amp; Comm.</option>
                         <option value="CE">Chemical Engineering</option>
                     </select>
                     <i class="fa-solid fa-chevron-down"></i>
@@ -228,18 +263,18 @@
                         <span class="brand-text">Nitil Verma</span>
                     </div>
                     <p class="footer-bio">Engineering the future of seamless academic resource distribution.</p>
-                    <P class="footer-bio">THANKS FOR VISITING!!</P>
+                    <p class="footer-bio">THANKS FOR VISITING!!</p>
                 </div>
                 <div class="footer-col">
                     <h4>Quick Links</h4>
                     <ul>
                         <li><a href="/"><i class="fa-solid fa-house"></i> Home</a></li>
-                        <li><a href="https://www.svpuat.edu.in/" target="_blank"><i class="fa-solid fa-building-columns"></i> University</a></li>
-                        <li><a href="https://www.svpuat.edu.in/college-of-technology.php?id=3" target="_blank"><i class="fa-solid fa-graduation-cap"></i> College Page</a></li>
+                        <li><a href="https://www.svpuat.edu.in/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-building-columns"></i> University</a></li>
+                        <li><a href="https://www.svpuat.edu.in/college-of-technology.php?id=3" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap"></i> College Page</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Legal & Support</h4>
+                    <h4>Legal &amp; Support</h4>
                     <ul>
                         <li><a href="mailto:nitilvermagaili@gmail.com"><i class="fa-solid fa-envelope"></i> Contact Support</a></li>
                         <li><a href="terms-of-services.txt"><i class="fa-solid fa-file-contract"></i> Terms of Service</a></li>
@@ -249,14 +284,14 @@
                 <div class="footer-col">
                     <h4>Connect</h4>
                     <div class="social-links">
-                        <a href="https://www.linkedin.com/in/cdnitilverma/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                        <a href="https://github.com/beforegtavi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.instagram.com/nitilrverma/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/cdnitilverma/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/beforegtavi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/nitilrverma/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Designed & Developed by Nitil Verma. All rights reserved.</p>
+                <p>&copy; 2026 Designed &amp; Developed by Nitil Verma. All rights reserved.</p>
             </div>
         </div>
     </footer>
